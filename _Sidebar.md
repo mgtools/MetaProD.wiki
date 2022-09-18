@@ -1,3 +1,5 @@
+[Home](https://github.com/mgtools/MetaProD/wiki)
+
 [Installation](https://github.com/mgtools/MetaProD/wiki/Installation-Overview)
 
 [Running MetaProD](https://github.com/mgtools/MetaProD/wiki/Running-MetaProD)

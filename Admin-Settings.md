@@ -7,7 +7,7 @@ Note that while the software allows one to configure multiple settings in case o
 
 Click on an existing setting to edit it or use the "ADD SETTING" button (top right) to add a new one.
 
-## Adding/Editing a Reagent
+## Adding/Editing a Setting
 ![website_admin_settings_edit](https://user-images.githubusercontent.com/23535425/190260206-f2175ee5-59ed-435c-8aef-3cc46c610a41.png)
 
 ### Description of Fields

@@ -32,7 +32,7 @@ To install the required packages, the following command should be run inside the
 
 ### .NET (5.0) Instructions
 
-.NET (5.0) is required for MetaMorpheus (6.0 and higher may also but have not been tested)
+.NET (5.0) is required for MetaMorpheus (6.0 and higher may also work but have not been tested)
 
 [Download Link](https://download.visualstudio.microsoft.com/download/pr/904da7d0-ff02-49db-bd6b-5ea615cbdfc5/966690e36643662dcc65e3ca2423041e/dotnet-sdk-5.0.408-linux-x64.tar.gz)
 

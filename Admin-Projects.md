@@ -1,5 +1,5 @@
 # Project Configuration
-![website_admin_projects](https://user-images.githubusercontent.com/23535425/190215751-cae8a506-c82e-4753-895a-ebf2bd9e7181.png)
+![website_admin_projects](https://user-images.githubusercontent.com/23535425/190881579-13fde676-a1cd-4854-b1b7-e6e37a8a87bf.png)
 
 This allows one to view, edit, add, or delete projects set up for the software.
 
@@ -8,7 +8,7 @@ A project is typically an individual dataset for which one would like to conduct
 Click on an existing project to edit it or use the "ADD PROJECT" button (top right) to add a new one.
 
 ## Adding/Editing a Project
-![website_admin_project_edit](https://user-images.githubusercontent.com/23535425/190232288-1de54a78-9c2d-4d5b-8c1d-b9d0efd8ddce.png)
+![website_admin_project_edit](https://user-images.githubusercontent.com/23535425/190881596-d39428b0-872e-4320-801e-80e9b5f26f1f.png)
 
 ### Description of Fields
 

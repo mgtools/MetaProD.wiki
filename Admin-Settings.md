@@ -1,5 +1,5 @@
 # Setting Configuration
-![website_admin_settings](https://user-images.githubusercontent.com/23535425/190216007-1574a64e-d061-4f5c-812b-92519f77dd88.png)
+![website_admin_settings](https://user-images.githubusercontent.com/23535425/190881656-6f8d3d33-0fe1-46ae-9bc5-3a01269e4901.png)
 
 This page allows one to view, edit, or delete settings that are software wide. 
 
@@ -8,7 +8,7 @@ Note that while the software allows one to configure multiple settings in case o
 Click on an existing setting to edit it or use the "ADD SETTING" button (top right) to add a new one.
 
 ## Editing a Setting
-![website_admin_settings_edit](https://user-images.githubusercontent.com/23535425/190260206-f2175ee5-59ed-435c-8aef-3cc46c610a41.png)
+![website_admin_settings_edit](https://user-images.githubusercontent.com/23535425/190881661-2519e7fa-fb87-4662-b617-5426fbbd72f9.png)
 
 ### Description of Fields
 

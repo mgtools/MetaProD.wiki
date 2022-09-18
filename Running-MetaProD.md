@@ -16,19 +16,19 @@ A project must be created before running files. Two projects (example and exampl
 
 On the admin website, one can create a brand new project. Navigate to the "Projects" section on the admin website and click "ADD PROJECT" at the top right.
 
-![website_create_project](https://user-images.githubusercontent.com/23535425/190422537-4ac5a549-8505-4940-968b-712582b6e69d.png)
+![website_admin_projects](https://user-images.githubusercontent.com/23535425/190881476-1257000b-8d92-4bf7-a377-94dfe0a657ac.png)
 
 From there, one can specify a project name and an optional description. Project names must be unique (will be enforced automatically).
 
 ### Creating Search Settings For a Project
 Once a project has been created, search settings need to be specified for the project. Navigate to the "Search settings" section on the admin website and click "ADD SEARCH SETTING" at the top right.
 
-![website_create_search_settings](https://user-images.githubusercontent.com/23535425/190423574-bf675628-7505-44ee-991c-57c9d3287e34.png)
+![website_admin_searchsettings](https://user-images.githubusercontent.com/23535425/190881487-d3d96568-9303-4ae4-8d69-d459dcff9cee.png)
 
 From here, various settings can be specified per project with some defaults pre-configured. More information about the settings is available in the [Search Settings](https://github.com/mgtools/MetaProD/wiki/Admin-Search-Settings) part of the documentation. 
 
-![website_admin_searchsettings_edit1](https://user-images.githubusercontent.com/23535425/190423779-103aedca-8416-48d1-8804-bc9018d1bc51.png)
-![website_admin_searchsettings_edit2](https://user-images.githubusercontent.com/23535425/190423797-79e28bb9-4ba9-4637-b95f-ff4792ccea88.png)
+![website_admin_searchsettings_edit1](https://user-images.githubusercontent.com/23535425/190881497-15d7a2f5-d251-4638-8297-8c987c5b3159.png)
+![website_admin_searchsettings_edit2](https://user-images.githubusercontent.com/23535425/190881498-ce4dbd8f-7e45-46c3-a8e1-00ccb383cd3a.png)
 
 Click save at the bottom right once the desired settings have been configured.
 

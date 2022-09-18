@@ -1,13 +1,13 @@
 # Search setting Configuration
-![website_admin_searchsettings](https://user-images.githubusercontent.com/23535425/190215939-328d713d-34ff-4d37-89a0-ddf567fe7db5.png)
+![website_admin_searchsettings](https://user-images.githubusercontent.com/23535425/190881639-5067e0c1-e745-44ed-a840-7ba0c297d77e.png)
 
 This page allows one to view, add, or delete specific mass spectrometry and analysis settings unique to a project.
 
 Click on an existing search setting to edit it or use the "ADD SEARCH SETTING" button (top right) to add a new one.
 
 ## Adding/Editing a Search Setting
-![website_admin_searchsettings_edit1](https://user-images.githubusercontent.com/23535425/190257766-3827390e-079b-44ed-ae55-75da21430011.png)
-![website_admin_searchsettings_edit2](https://user-images.githubusercontent.com/23535425/190257783-dc88af38-80a4-42e8-a801-7b7894498b35.png)
+![website_admin_searchsettings_edit1](https://user-images.githubusercontent.com/23535425/190881649-2b1ba9bc-866b-4e46-87e0-2480e36e02f9.png)
+![website_admin_searchsettings_edit2](https://user-images.githubusercontent.com/23535425/190881651-bc8ee396-38f0-4cc5-bba1-26d18befeda9.png)
 
 ### Description of Fields
 

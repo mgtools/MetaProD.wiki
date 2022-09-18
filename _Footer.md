@@ -1,0 +1,1 @@
+All screenshots can be opened in a new window/tab to view a larger version.

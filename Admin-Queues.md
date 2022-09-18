@@ -1,5 +1,5 @@
 # Queue Configuration
-![website_admin_queues](https://user-images.githubusercontent.com/23535425/190215804-a1f39c86-3af4-4834-859a-0938852e35bb.png)
+![website_admin_queues](https://user-images.githubusercontent.com/23535425/190881601-b5c16ad5-10be-4a94-a5eb-03925328e3ff.png)
 
 This page allows one to view all the files added to the queue system, their associated project, the filename, sample, status, error status, whether the file has been set to be skipped, and the associated job.
 
@@ -23,7 +23,7 @@ This page allows one to view all the files added to the queue system, their asso
 **It is recommended to not use this page to add a queue entry. Use the command-line command 'update_queue' to add entries because this will ensure all the proper directories and database entries are added.**
 
 ## Editing a Queue Entry
-![website_admin_queues_edit](https://user-images.githubusercontent.com/23535425/190232829-667be855-2343-4894-b139-917b0dafd81b.png)
+![website_admin_queues_edit](https://user-images.githubusercontent.com/23535425/190881606-5a81f87e-8dd2-48af-a757-e77f0cfc740b.png)
 
 ### Description of Fields
 

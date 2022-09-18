@@ -50,7 +50,7 @@ Once Python3, Java, MySQL, R, and .NET have been installed, the following steps 
 
 4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
 
-5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD`
+5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
 6. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
 

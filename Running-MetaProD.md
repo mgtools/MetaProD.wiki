@@ -1,11 +1,11 @@
-This page will include the general process to create a new project, generate a FASTA, run the files, and view the results. More information about specific steps may be available in the [Available Commands](https://github.com/jcanderan/mpdoc/wiki/Available-Commands), [Admin Website](https://github.com/jcanderan/mpdoc/wiki/Admin-Website) or [Results]() documentation pages.
+This page will include the general process to create a new project, generate a FASTA, run the files, and view the results. More information about specific steps may be available in the [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands), [Admin Website](https://github.com/mgtools/MetaProD/wiki/Admin-Website) or [Results]() documentation pages.
 
 ### Running the webserver
 The webserver should be running via `python3 manage.py runserver ip_address:port` (see [Available Commands](https://github.com/jcanderan/mpdoc/wiki/Available-Commands for more information))
 
 ### Configuring settings for the software
-Software installation directories and data locations need to be configured before the software can be run. More information is available in the [Settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Settings) documentation.
-![website_admin_settings_edit](https://user-images.githubusercontent.com/23535425/190424443-e1cdc89a-cfe4-4c80-b96f-fc021072fc81.png)
+Software installation directories and data locations need to be configured before the software can be run. More information is available in the [Settings](https://github.com/mgtools/MetaProD/wiki/Admin-Settings) documentation.
+
 
 The noteworthy things that should be changed are the location of the software. This is the base directory MetaProD has been installed in. For example, if it is in /home/metaprod/install, include only that directory rather than /home/metaprod/install/MetaProD.
 
@@ -25,7 +25,7 @@ Once a project has been created, search settings need to be specified for the pr
 
 ![website_create_search_settings](https://user-images.githubusercontent.com/23535425/190423574-bf675628-7505-44ee-991c-57c9d3287e34.png)
 
-From here, various settings can be specified per project with some defaults pre-configured. More information about the settings is available in the [Search Settings](https://github.com/jcanderan/mpdoc/wiki/Admin-Search-Settings) part of the documentation. 
+From here, various settings can be specified per project with some defaults pre-configured. More information about the settings is available in the [Search Settings](https://github.com/mgtools/MetaProD/wiki/Admin-Search-Settings) part of the documentation. 
 
 ![website_admin_searchsettings_edit1](https://user-images.githubusercontent.com/23535425/190423779-103aedca-8416-48d1-8804-bc9018d1bc51.png)
 ![website_admin_searchsettings_edit2](https://user-images.githubusercontent.com/23535425/190423797-79e28bb9-4ba9-4637-b95f-ff4792ccea88.png)

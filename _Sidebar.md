@@ -3,6 +3,7 @@
 [Installation](https://github.com/mgtools/MetaProD/wiki/Installation-Overview)
 
 [Running MetaProD](https://github.com/mgtools/MetaProD/wiki/Running-MetaProD)
+[Adding a Multiplexed Project](https://github.com/mgtools/MetaProD/wiki/Multiplexed-Project)
 
 [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands)
 ***

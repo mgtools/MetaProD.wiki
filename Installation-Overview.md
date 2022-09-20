@@ -26,7 +26,9 @@
 
 First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
-1. Create a main directory for the installation. For example, this might be /home/metaprod/install for the metaprod user on the system.
+1. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+
+2. Create a main directory for the installation. For example, this might be /home/metaprod/install for the metaprod user on the system.
 
 3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
 
@@ -34,11 +36,25 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
-6. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
+6. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
 
-7. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+* We have provided a ZIP file (484 MB) with all available needed software at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz (for example, CD into the software directory and then run `wget https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz`)
 
-8. Follow the Python, .NET, and SQL Instructions Below, as needed.
+* Extract the file using: `tar -xf metaprod_software.tar.gz`
+
+* Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), and [Reporter](https://compomics.github.io/projects/reporter) into the software directory and extract them. This is useful for updating those individual software packages.
+
+* Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
+
+7. Follow the Python, .NET, and SQL instructions below, as needed.
+
+8. Follow the Finalizing Installing section after Python, .NET, and SQL have been installed.
+
+9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz
+
+This should be download and extracted into the fasta folder in the main directory.
+
+If this is not downloaded ahead of time, the software will automatically attempt to download the files from Uniprot and create a new profile FASTA. This may be slow depending on the speed of Uniprot as it is necessary to download the full pan proteomes (and some reference) for all bacterial species.
 
 ### Python Instructions
 
@@ -79,6 +95,17 @@ The following settings must be changed:
 `'HOST': 'localhost',` change localhost if the database server is not on the same server
 
 `'PORT': '3306',` change 3306 if the database server is on a different port
+
+### Finalizing Installing
+
+Once the software has been installed and the SQL database has been configured, run the following commands inside the MetaProD folder to install the initial tables into the database:
+
+`python3 manage.py makemigrations`
+
+`python3 manage.py migrate`
+
+`./loadconfig`
+
 
 ### Running MetaProD
 

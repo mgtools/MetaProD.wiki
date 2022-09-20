@@ -1,7 +1,11 @@
 This page will include the general process to create a new project, generate a FASTA, run the files, and view the results. More information about specific steps may be available in the [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands), [Admin Website](https://github.com/mgtools/MetaProD/wiki/Admin-Website) or [Results]() documentation pages.
 
+### Creating the superuser
+
+Before running the webserver, create a super user who will have initial access to the admin panel. See `python3 manage.py createsuperuser` under [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands) for more information.
+
 ### Running the webserver
-The webserver should be running via `python3 manage.py runserver ip_address:port` (see [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands))
+The webserver should be run via `python3 manage.py runserver ip_address:port` See [Available Commands](https://github.com/mgtools/MetaProD/wiki/Available-Commands) for more information.
 
 ### Configuring settings for the software
 Software installation directories and data locations need to be configured before the software can be run. More information is available in the [Settings](https://github.com/mgtools/MetaProD/wiki/Admin-Settings) documentation.

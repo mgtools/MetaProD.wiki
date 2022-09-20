@@ -2,7 +2,7 @@ This page will include the general process to create a new project, generate a F
 
 Summary of steps for a project (see below for more details):
 1. Create a project and add and configure the search settings for that project.
-2. update_queue for a project to add the files and generate the initial FASTA.
+2. update_queue for a project to add the files and generate the initial profile FASTA and copy it to the correct place
 3. generate_fasta for a project to generate the initial profiling FASTA
 4. run_queue for a project (profile step) to run through all the programs.
 5. update_queue again to look at the top species and generate the full-proteome FASTA.

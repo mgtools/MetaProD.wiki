@@ -52,7 +52,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
 
-* This should be download and extracted into the fasta folder in the main directory.
+* This should be download and extracted into the fasta folder in the main directory. There should now be crap.fasta, full.fasta, human.fasta, profile.fasta, PPmembership.txt, and ref_proteomes_list.fsv files in the directory along with pan and ref folders.
 
 * If this is not downloaded ahead of time, the software will automatically attempt to download the files from Uniprot and create a new profile FASTA when generating a FASTA the first time. This may be slow (many hours) depending on the speed of Uniprot as it is necessary to download the full pan proteomes (and some reference) for all bacterial species.
 

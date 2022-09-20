@@ -56,7 +56,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * If this is not downloaded ahead of time, the software will automatically attempt to download the files from Uniprot and create a new profile FASTA when generating a FASTA the first time. This may be slow (many hours) depending on the speed of Uniprot as it is necessary to download the full pan proteomes (and some reference) for all bacterial species.
 
-10. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz
+10. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz (16.5 GB)
 
 This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
 

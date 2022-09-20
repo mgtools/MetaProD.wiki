@@ -58,6 +58,8 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 10. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz
 
+This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
+
 Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
 
 ### Python Instructions

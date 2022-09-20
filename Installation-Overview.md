@@ -34,7 +34,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
 
-5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
+5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/mgtools/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
 6. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
 
@@ -115,7 +115,7 @@ Once the software has been installed and the SQL database has been configured, r
 
 ### Running MetaProD
 
-See the [Running](https://github.com/jcanderan/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
+See the [Running](https://github.com/mgtools/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
 ## Notes about software
 

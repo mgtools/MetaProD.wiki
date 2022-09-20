@@ -50,7 +50,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 8. Follow the Finalizing Installing section after Python, .NET, and SQL have been installed.
 
-9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz
+9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
 
 This should be download and extracted into the fasta folder in the main directory.
 

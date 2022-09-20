@@ -10,10 +10,13 @@ The webserver should be run via `python3 manage.py runserver ip_address:port` Se
 ### Configuring settings for the software
 Software installation directories and data locations need to be configured before the software can be run. More information is available in the [Settings](https://github.com/mgtools/MetaProD/wiki/Admin-Settings) documentation.
 
+The noteworthy things that should be changed are "Install folder". This is the base directory MetaProD has been installed in. For example, if it is in /home/metaprod/install, include only that directory rather than /home/metaprod/install/MetaProD.
 
-The noteworthy things that should be changed are the location of the software. This is the base directory MetaProD has been installed in. For example, if it is in /home/metaprod/install, include only that directory rather than /home/metaprod/install/MetaProD.
+The "Data folder" is the location where data is stored. Each project's data will then be installed in /data_folder/project_name. For example, if the configured data folder is /home/metaprod/data and the project name is "example", then example's data will be stored in /home/metaprod/data/example.
 
-The data folder is the location where data is stored. Each project's data will then be installed in /data_folder/project_name. For example, if the configured data folder is /home/metaprod/data and the project name is "example", then example's data will be stored in /home/metaprod/data/example.
+Memory and threads should also be configured depending on the system.
+
+Software versions need to be changed if the software is change to a different version.
 
 ### Creating a Project
 A project must be created before running files. Two projects (example and example2) are available by default. To create a new project, navigate to the website admin page (e.g. http://10.0.0.10:8080/admin depending on the IP address and port used for the runserver command). 

@@ -41,7 +41,7 @@ Click save at the bottom right once the desired settings have been configured.
 
 ### Adding files to a project
 
-Files for a project should be installed in the "raw" folder for a project in the configured data folder. For example, if the data folder for the software is /home/metaprod/data and the project name is "example", then all MS files should be in the /home/metaprod/data/raw folder. These files can either be in the mzML or RAW format. If they are not in that format, consider using "msconvert" or other conversion software to convert them ahead of time.
+Files for a project should be installed in the "raw" folder for a project in the configured data folder. For example, if the data folder for the software is /home/metaprod/data and the project name is "example", then all MS files should be in the /home/metaprod/data/example/raw folder. These files can either be in the mzML or RAW format. If they are not in that format, consider using "msconvert" or other conversion software to convert them ahead of time.
 
 Once all the desired files are in the "raw" folder, files can be added to a project by running the following command from inside the MetaProD folder:
 

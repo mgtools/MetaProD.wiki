@@ -22,6 +22,24 @@
 
 ## Installation Instructions
 
+### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
+
+First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
+
+1. Create a main directory for the installation. For example, this might be /home/metaprod/install
+
+3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
+
+4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
+
+5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
+
+6. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
+
+7. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+
+8. Follow the Python, .NET, and SQL Instructions Below, as needed.
+
 ### Python Instructions
 
 The Python tested is 3.8.10 but other Python3 versions should work.
@@ -39,22 +57,6 @@ To install the required packages, the following command should be run inside the
 .NET was installed using the following commands as the user who will run MetaProD after downloading the file from the link above:
 
 ![image](https://user-images.githubusercontent.com/23535425/190453186-4ccabc0d-914a-4244-af0f-9edaf655a5e8.png)
-
-### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
-
-Once Python3, Java, MySQL, R, and .NET have been installed, the following steps should be performed:
-
-1. Create a main directory for the installation. For example, this might be /home/metaprod/install
-
-3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
-
-4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
-
-5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/jcanderan/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
-
-6. Download SearchGUI, PeptideShaker, and Reporter into the software directory and extract them. 
-
-7. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
 
 ### Configuring the Database
 

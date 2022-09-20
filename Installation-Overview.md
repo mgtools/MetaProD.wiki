@@ -26,7 +26,7 @@
 
 First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
-1. Create a main directory for the installation. For example, this might be /home/metaprod/install
+1. Create a main directory for the installation. For example, this might be /home/metaprod/install for the metaprod user on the system.
 
 3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
 

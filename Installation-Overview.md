@@ -96,7 +96,7 @@ The following settings must be changed:
 
 `'PORT': '3306',` change 3306 if the database server is on a different port
 
-### Finalizing Installing
+### Finalizing Installion
 
 Once the software has been installed and the SQL database has been configured, run the following commands inside the MetaProD folder to install the initial tables into the database:
 

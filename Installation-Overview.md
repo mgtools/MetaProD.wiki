@@ -42,7 +42,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * Extract the file using: `tar -xf metaprod_software.tar.gz`
 
-* Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), and [Reporter](https://compomics.github.io/projects/reporter) into the software directory and extract them. This is useful for updating those individual software packages.
+* Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), [Reporter](https://compomics.github.io/projects/reporter) and [PEMM](https://omics.informatics.indiana.edu/MetaProD/software/PEMM_1.0.tar.gz) into the software directory and extract them. This is useful for updating those individual software packages.
 
 * Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
 
@@ -52,15 +52,15 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
 
-* This should be download and extracted into the fasta folder in the main directory. There should now be crap.fasta, full.fasta, human.fasta, profile.fasta, PPmembership.txt, and ref_proteomes_list.fsv files in the directory along with pan and ref folders.
+* This should be download and extracted into the fasta folder in the main directory. There should now be crap.fasta, full.fasta, human.fasta, profile.fasta, PPmembership.txt, and ref_proteomes_list.tsv files in the directory along with pan and ref folders.
 
 * If this is not downloaded ahead of time, the software will automatically attempt to download the files from Uniprot and create a new profile FASTA when generating a FASTA the first time. This may be slow (many hours) depending on the speed of Uniprot as it is necessary to download the full pan proteomes (and some reference) for all bacterial species.
 
 10. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz (16.5 GB)
 
-This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
+* This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
 
-Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
+* Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
 
 ### Python Instructions
 

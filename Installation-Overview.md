@@ -70,7 +70,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 11. Running MetaProD
 
-* See the [Running](https://github.com/mgtools/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
+* See the [Running](https://github.com/mgtools/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
 ### Python Instructions
 

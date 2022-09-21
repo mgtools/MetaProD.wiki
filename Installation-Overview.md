@@ -48,7 +48,13 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 7. Follow the Python, .NET, and SQL instructions below, as needed.
 
-8. Follow the Finalizing Installing section after Python, .NET, and SQL have been installed.
+8. Finalize installation section after Python, .NET, and SQL have been installed by running the following 3 commands:
+
+* `python3 manage.py makemigrations` (this creates SQL commands to update the database)
+
+* `python3 manage.py migrate` (this applies the SQL commands to the database)
+
+* `./loadconfig` (this loads the example projects and default configuration)
 
 9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
 
@@ -105,17 +111,6 @@ The following settings must be changed:
 `'HOST': 'localhost',` change localhost if the database server is not on the same server
 
 `'PORT': '3306',` change 3306 if the database server is on a different port
-
-### Finalizing Installation
-
-Once the software has been installed and the SQL database has been configured, run the following commands inside the MetaProD folder to install the initial tables into the database:
-
-`python3 manage.py makemigrations`
-
-`python3 manage.py migrate`
-
-`./loadconfig`
-
 
 ### Running MetaProD
 

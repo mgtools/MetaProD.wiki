@@ -112,6 +112,8 @@ The Python tested is 3.8.10 but other Python3 versions should work. Python2 will
 
 `mkdir -p $HOME/dotnet && tar zxf dotnet-sdk-5.0.408-linux-x64.tar.gz -C $HOME/dotnet`
 
+Add the two lines to .bash_profile or the appropriate file:
+
 `export DOTNET_ROOT=$HOME/dotnet`
 
 `export PATH=$PATH:$HOME/dotnet`

@@ -68,6 +68,10 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
 
+11. Running MetaProD
+
+See the [Running](https://github.com/mgtools/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
+
 ### Python Instructions
 
 The Python tested is 3.8.10 but other Python3 versions should work.
@@ -111,10 +115,6 @@ The following settings must be changed:
 `'HOST': 'localhost',` change localhost if the database server is not on the same server
 
 `'PORT': '3306',` change 3306 if the database server is on a different port
-
-### Running MetaProD
-
-See the [Running](https://github.com/mgtools/mpdoc/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
 ## Notes about software
 

@@ -78,7 +78,11 @@ To install the required packages, the following command should be run inside the
 
 .NET was installed using the following commands as the user who will run MetaProD after downloading the file from the link above:
 
-![image](https://user-images.githubusercontent.com/23535425/190453186-4ccabc0d-914a-4244-af0f-9edaf655a5e8.png)
+`mkdir -p $HOME/dotnet && tar zxf dotnet-sdk-5.0.408-linux-x64.tar.gz -C $HOME/dotnet`
+
+`export DOTNET_ROOT=$HOME/dotnet`
+
+`export PATH=$PATH:$HOME/dotnet`
 
 ### Configuring the Database
 

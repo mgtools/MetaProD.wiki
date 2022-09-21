@@ -20,6 +20,8 @@
 
 * Java (tested with openjdk 11.0.16 but Java 9+ should be supported. See notes below.)
 
+* Mono (tested with 6.8.0.105)
+
 ## Installation Instructions
 
 ### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
@@ -36,7 +38,9 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/mgtools/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
-6. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
+6. Within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
+
+7. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
 
 * We have provided a ZIP file (484 MB) with all available needed software at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz (for example, CD into the software directory and then run `wget https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz`)
 
@@ -46,9 +50,29 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
 
-7. Follow the Python, .NET, and SQL instructions below, as needed.
+8. Follow the Python, .NET, Mono, and SQL instructions below, as needed.
 
-8. Finalize installation section after Python, .NET, and SQL have been installed by running the following 3 commands:
+9. Configure the software for the SQL database.
+
+* An SQL database must be created and MetaProD must have access to this database. It is recommended that a unique user/password is created for MetaProD.
+
+* Inside the MetaProD folder (downloaded from GitHub), edit the file metaprod/settings.py 
+
+* The following settings must be changed:
+
+* `ALLOWED_HOSTS = ["10.0.0.10"]` change 10.0.0.10 to the IP of the system running the webserver.
+
+* `'NAME': 'database',` change database to the name of the database assigned to MetaProD.
+
+* `'USER': 'username',` change username to the user that has access to the database assigned above
+
+* `'PASSWORD': 'password',` change password to the password for the user above
+
+* `'HOST': 'localhost',` change localhost if the database server is not on the same server
+
+* `'PORT': '3306',` change 3306 if the database server is on a different port
+
+10. Finalize installation by running the following 3 commands inside the MetaProD folder:
 
 * `python3 manage.py makemigrations` (this creates SQL commands to update the database)
 
@@ -56,29 +80,27 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * `./loadconfig` (this loads the example projects and default configuration)
 
-9. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
+11. (Optional) We have provided the initial FASTA files and folders as a download available at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_fasta.tar.gz (17.5 GB)
 
 * This should be download and extracted into the fasta folder in the main directory. There should now be crap.fasta, full.fasta, human.fasta, profile.fasta, PPmembership.txt, and ref_proteomes_list.tsv files in the directory along with pan and ref folders.
 
 * If this is not downloaded ahead of time, the software will automatically attempt to download the files from Uniprot and create a new profile FASTA when generating a FASTA the first time. This may be slow (many hours) depending on the speed of Uniprot as it is necessary to download the full pan proteomes (and some reference) for all bacterial species.
 
-10. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz (16.5 GB)
+12. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz (16.5 GB)
 
 * This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
 
 * Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
 
-11. Running MetaProD
+13. Running MetaProD
 
 * See the [Running](https://github.com/mgtools/MetaProD/wiki/Running-MetaProD) documentation for information about how to run MetaProD once installed. 
 
-### Python Instructions
+## Notes and some instructions about software
 
-The Python tested is 3.8.10 but other Python3 versions should work.
+### Python Notes
 
-To install the required packages, the following command should be run inside the MetaProD directory.
-
-`pip3 install -r requirements.txt`
+The Python tested is 3.8.10 but other Python3 versions should work. Python2 will not work.
 
 ### .NET (5.0) Instructions
 
@@ -94,29 +116,23 @@ To install the required packages, the following command should be run inside the
 
 `export PATH=$PATH:$HOME/dotnet`
 
-### Configuring the Database
+### Mono (6.8.0.105) Instructions
 
-An SQL database must be created and MetaProD must have access to this database. It is recommended that a unique user/password is created for MetaProD.
+Mono is required for ThermoRawFileParser (included with SearchGUI) to convert RAW files to other formats.
 
-Inside the MetaProD folder (downloaded from GitHub), edit the file metaprod/settings.py
+Mono can be installed using package managers for the local linux system (e.g. `sudo apt install mono-complete`) or by using the following commands from the home directory for the user (may need to be adjusted for the local system and require additional software not listed):
 
-This is where you will specify the database name, username, and password along with the IP you use to bind to the webserver.
+`wget https://download.mono-project.com/sources/mono/mono-6.8.0.105.tar.xz`
 
-The following settings must be changed:
+`tar -xf mono-6.8.0.105.tar.xz`
 
-`ALLOWED_HOSTS = ["10.0.0.10"]` change 10.0.0.10 to the IP of the system running the webserver.
+`cd mono-6.8.0.105`
 
-`'NAME': 'database',` change database to the name of the database assigned to MetaProD.
+`./configure --prefix=$HOME/.local`
 
-`'USER': 'username',` change username to the user that has access to the database assigned above
+`make`
 
-`'PASSWORD': 'password',` change password to the password for the user above
-
-`'HOST': 'localhost',` change localhost if the database server is not on the same server
-
-`'PORT': '3306',` change 3306 if the database server is on a different port
-
-## Notes about software
+`make install`
 
 ### SQL Notes
 Many version of SQL are supported by Django and therefore by MetaProD but MySQL is supported by default. However, the software has been tested using SQLite3 and MySQL. It should be noted that SQLite3 will likely not work in HPC situations.
@@ -131,7 +147,7 @@ JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.co
 
 ### R notes
 
-Version 4.2.0 of R has been tested but others should work.
+Version 4.2.0 of R has been tested but others should work. R can typically be installed by running the following command: `sudo apt install r-base-dev` but the exact instructions will depend on the system.
 
 PEMM is not available on CRAN but we have included it in our software package file as well as an independent download. It should be placed into the software folder as with SearchGUI/PeptideShaker/Reporter.
 

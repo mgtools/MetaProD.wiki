@@ -10,17 +10,17 @@
 
 * R (tested with version 4.2.0) (See notes below.)
 
-* SearchGUI (tested with 4.1.16. Note that as of writing this, 4.1.17 will not work).
-
-* PeptideShaker (tested with 2.2.9)
-
-* Reporter (tested with 0.9.8)
-
 * .NET (5.0) (See notes below.)
 
 * Java (tested with openjdk 11.0.16 but Java 9+ should be supported. See notes below.)
 
 * Mono (tested with 6.8.0.105)
+
+* SearchGUI (tested with 4.1.16. Note that as of writing this, 4.1.17 will not work).
+
+* PeptideShaker (tested with 2.2.9)
+
+* Reporter (tested with 0.9.8)
 
 ## Installation Instructions
 

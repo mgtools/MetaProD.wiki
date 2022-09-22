@@ -1,6 +1,6 @@
 Multiplexed projects require a few more steps to add compared to a label-free project.
 
-This is an overview of how to add a project.
+This is an overview of how to add a multiplexed project.
 
 ## Add a New Project
 

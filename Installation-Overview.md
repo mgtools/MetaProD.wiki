@@ -50,7 +50,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
 
-8. Ensure .NET, Mono, and MySQL are installed (see Notes below).
+8. Ensure .NET, Mono, Java, R, and MySQL are installed (see Notes below).
 
 9. Configure the software for the SQL database.
 

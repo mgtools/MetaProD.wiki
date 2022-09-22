@@ -38,7 +38,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/mgtools/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
-6. Within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
+6. Ensure Python3 is installed and within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
 
 7. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
 
@@ -50,7 +50,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
 
-8. Follow the Python, .NET, Mono, and SQL instructions below, as needed.
+8. Ensure .NET, Mono, and MySQL are installed (see Notes below).
 
 9. Configure the software for the SQL database.
 

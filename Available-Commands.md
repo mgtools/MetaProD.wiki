@@ -44,6 +44,12 @@ Note that example is the name of a project.
 
 **Example:** `./analyze_results example`
 
+## generate_secret.py
+
+** Function:** Generates a new secret key for Django and prints it out. This is useful to change the default secret key MetaProD comes with.
+
+**Usage:** `python3 generate_secret.py`
+
 # Commands included as part of Django:
 
 Django includes many commands. A full list of commands can be obtained by running: _python3 manage.py_. See the Django documentation (_python3 manage.py help subcommand_ for information about most of these commands but we have included information about some more commonly-used ones.

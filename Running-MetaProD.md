@@ -88,3 +88,5 @@ Once files have completed the full-proteome search, `./update_queue project_name
 
 ### Analyzing Results
 For multiplexed projects (as configured in the search settings), `./analyze_results project_name` will attempt to run PEMM and DEqMS (if also configured in the search settings) to determine the differentially expressed proteins for a project. Upon successful completion of the script, the results will available on the results webpage and as files within the "Results" folder within the data folder for a project.
+
+Note: Running this the first time may prompt to install packages in a personal directory (select yes) and compile some R packages.

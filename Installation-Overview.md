@@ -169,6 +169,10 @@ PEMM is not available on CRAN but we have included it in our software package fi
 
 These software packages are developed and maintain by another party and therefore occasionally may have their own bugs, issues, and new versions may cause MetaProD to not work. 
 
+### MetaMorpheus note
+
+We have encountered issues with MetaMorpheus and Ubuntu 22.04 due to changes in the libraries included with Ubuntu.
+
 ### MyriMatch note
 
 MyriMatch (not selected by default) may give an error on Linux systems. The error will be similar to the following: `locale::facet::_S_create_c_locale name not valid`

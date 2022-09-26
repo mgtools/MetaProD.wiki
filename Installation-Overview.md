@@ -28,19 +28,21 @@
 
 First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
-1. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
+1. Ensure Python3, .NET, Mono, Java, R, and MySQL are installed (see Notes below).
 
-2. Create a main directory for the installation. For example, this might be /home/metaprod/install for the metaprod user on the system.
+2. Create a data folder in which all project MS files and output will be stored. For example, this might be /home/metaprod/data but can be any directory accessible by the user running MetaProD. 
 
-3. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
+3. Create a main directory for the installation. For example, this might be /home/metaprod/install for the metaprod user on the system.
 
-4. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
+4. Within the main directory, create the "software" subdirectory. For example, create /home/metaprod/install/software
 
-5. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/mgtools/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
+5. Within the main directory, create the "fasta" subdirectory. For example, create /home/metaprod/install/fasta
 
-6. Ensure Python3 is installed and within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
+6. Download MetaProD into the main directory created in step 1 (not software) using the following command: `git clone https://github.com/mgtools/MetaProD.git MetaProD` For example, MetaProD will now be in the /home/metaprod/install/MetaProD directory
 
-7. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
+7. Within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
+
+8. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
 
 * We have provided a ZIP file (484 MB) with all available needed software at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz (for example, CD into the software directory and then run `wget https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz`)
 
@@ -49,8 +51,6 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 * Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), [Reporter](https://compomics.github.io/projects/reporter) and [PEMM](https://omics.informatics.indiana.edu/MetaProD/software/PEMM_1.0.tar.gz) into the software directory and extract them. This is useful for updating those individual software packages.
 
 * Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
-
-8. Ensure .NET, Mono, Java, R, and MySQL are installed (see Notes below).
 
 9. Configure the software for the SQL database.
 
@@ -72,7 +72,9 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 * `'PORT': '3306',` change 3306 if the database server is on a different port
 
-10. Finalize installation by running the following 3 commands inside the MetaProD folder:
+10. Finalize installation by running the following 4 commands inside the MetaProD folder:
+
+* `python3 generate_secret.py` (this creates the secret key needed by Django)
 
 * `python3 manage.py makemigrations` (this creates SQL commands to update the database)
 
@@ -88,7 +90,7 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 12. (Optional) We have also provided the initial data needed to run the two example projects (example and example2). This can be downloaded at https://omics.informatics.indiana.edu/MetaProD/software/metaprod_data.tar.gz (16.5 GB)
 
-* This includes the SIHUMIx (S07) file (example) and sample 17 from the CPTAC Colon Cancer data (example2).
+* This includes the SIHUMIx (S07) file (example) and sample 17 (fractions 1 and 2 only) from the CPTAC Colon Cancer data (example2).
 
 * Download and extract this archive into the data folder (e.g. /home/metaprod/data). The data folder should now contain the example and example2 folders.
 
@@ -104,7 +106,7 @@ The Python tested is 3.8.10 but other Python3 versions should work. Python2 will
 
 ### .NET (5.0) Instructions
 
-.NET (5.0) is required for MetaMorpheus (6.0 and higher may also work but have not been tested)
+.NET (5.0) is required for MetaMorpheus (6.0 and higher will not work right now)
 
 [Download Link](https://download.visualstudio.microsoft.com/download/pr/904da7d0-ff02-49db-bd6b-5ea615cbdfc5/966690e36643662dcc65e3ca2423041e/dotnet-sdk-5.0.408-linux-x64.tar.gz)
 
@@ -141,15 +143,25 @@ Many version of SQL are supported by Django and therefore by MetaProD but MySQL 
 
 For information about how to change the database software used, please consult the [Django documentation](https://docs.djangoproject.com/en/4.1/ref/databases/).
 
+MySQL was installed using the following commands on Ubuntu:
+
+`sudo apt install mariadb-server`
+
+`sudo mysql_secure_installation`
+
+`sudo apt-get install libmysqlclient-dev`
+
 ### Java notes
 
 SearchGUI/PeptideShaker/Reporter require at least Java 9 but any version of Java 9 or later should work. The software has been tested using openjdk 11.0.16.
 
 JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html).
 
+Alternatively , Java may be installed using `sudo apt install openjdk-11-jre-headless`
+
 ### R notes
 
-Version 4.2.0 of R has been tested but others should work. R can typically be installed by running the following command: `sudo apt install r-base-dev` but the exact instructions will depend on the system.
+Version 4.2.0 of R has been tested but others should work. R can typically be installed by running the following command: `sudo apt install apt install r-base r-base-core r-recommended r-base-dev` but the exact instructions will depend on the system.
 
 PEMM is not available on CRAN but we have included it in our software package file as well as an independent download. It should be placed into the software folder as with SearchGUI/PeptideShaker/Reporter.
 

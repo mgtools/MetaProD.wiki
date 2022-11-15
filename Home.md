@@ -10,4 +10,4 @@ Available documentation:
 
 [Admin Website](https://github.com/mgtools/MetaProD/wiki/Admin-Website) - includes instructions on how to use the Admin Website. Documentation is available for the sub-pages on the admin website.
 
-[Results Website](https://github.com/mgtools/MetaProD/wiki/Results-Website) - includes instructions on how to browse the results website. Documentation is available for the sub-pages on the results website.
+[Results Website](https://github.com/mgtools/MetaProD/wiki/Results-Overview) - includes instructions on how to browse the results website. Documentation is available for the sub-pages on the results website.

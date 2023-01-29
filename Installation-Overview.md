@@ -22,6 +22,8 @@
 
 * Reporter (tested with 0.9.8)
 
+* MZmine (tested with 3.3.0)
+
 ## Installation Instructions
 
 ### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
@@ -42,15 +44,15 @@ First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
 
 7. Within the MetaProD directory, run `pip3 install -r requirements.txt` to install the required Python3 packages.
 
-8. Download and install SearchGUI, PeptideShaker, and Reporter into the software directory:
+8. Download and install SearchGUI, PeptideShaker, Reporter, and MZmine into the software directory:
 
-* We have provided a ZIP file (484 MB) with all available needed software at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz (for example, CD into the software directory and then run `wget https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz`)
+* We have provided a ZIP file (484 MB) with all available needed software (no MZmine yet) at: https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz (for example, CD into the software directory and then run `wget https://omics.informatics.indiana.edu/MetaProD/software/metaprod_software.tar.gz`)
 
 * Extract the file using: `tar -xf metaprod_software.tar.gz`
 
-* Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), [Reporter](https://compomics.github.io/projects/reporter) and [PEMM](https://omics.informatics.indiana.edu/MetaProD/software/PEMM_1.0.tar.gz) into the software directory and extract them. This is useful for updating those individual software packages.
+* Alternatively, one can download [SearchGUI](https://compomics.github.io/projects/searchgui), [PeptideShaker](https://compomics.github.io/projects/peptide-shaker), [Reporter](https://compomics.github.io/projects/reporter), [MZmine](https://github.com/mzmine/mzmine3/releases/tag/v3.3.0), and [PEMM](https://omics.informatics.indiana.edu/MetaProD/software/PEMM_1.0.tar.gz) into the software directory and extract them. This is useful for updating those individual software packages.
 
-* Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, and Reporter directories inside the software folder.
+* Once installed, there should be a PEMM_1.0.tar.gz file and SearchGUI, PeptideShaker, Reporter, MZmine directories inside the software folder. The MZmine folder may need to be renamed to MZmine-version (e.g., MZmine-3.3.0).
 
 9. Configure the software for the SQL database.
 

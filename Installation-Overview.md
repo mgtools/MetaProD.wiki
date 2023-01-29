@@ -12,7 +12,7 @@
 
 * .NET (5.0) (See notes below.)
 
-* Java (tested with openjdk 11.0.16 but Java 9+ should be supported. See notes below.)
+* Java (tested with openjdk 19.0.1 but Java 18+ should be supported. See notes below. )
 
 * Mono (tested with 6.8.0.105)
 
@@ -26,9 +26,9 @@
 
 ## Installation Instructions
 
-### Installing MetaProD, SearchGUI, PeptideShaker, and Reporter
+### Installing MetaProD, SearchGUI, PeptideShaker, Reporter, and MZmine
 
-First install MetaProD, SearchGUI, PeptideShaker, and Reporter:
+First install MetaProD, SearchGUI, PeptideShaker, Reporter, and MZmine:
 
 1. Ensure Python3, .NET, Mono, Java, R, and MySQL are installed (see Notes below).
 
@@ -156,6 +156,8 @@ MySQL was installed using the following commands on Ubuntu:
 ### Java notes
 
 SearchGUI/PeptideShaker/Reporter require at least Java 9 but any version of Java 9 or later should work. The software has been tested using openjdk 11.0.16.
+
+MZmine requires Java 18+ and the the software has been tested with openjdk 19.0.1.
 
 JDK version 11 can be downloaded from [the Oracle website](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html).
 

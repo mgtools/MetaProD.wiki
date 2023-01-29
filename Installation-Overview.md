@@ -22,7 +22,7 @@
 
 * Reporter (tested with 0.9.8)
 
-* MZmine (tested with 3.3.0)
+* MZmine (tested with 3.3.0) - optional: required only if one wishes to calculate peak areas
 
 ## Installation Instructions
 

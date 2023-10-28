@@ -10,7 +10,7 @@
 
 * R (tested with version 4.2.0) (See notes below.)
 
-* .NET (5.0) (See notes below.)
+* .NET (6.0) (See notes below.)
 
 * Java (tested with openjdk 19.0.1 but Java 18+ should be supported. See notes below. )
 
@@ -106,15 +106,25 @@ First install MetaProD, SearchGUI, PeptideShaker, Reporter, and MZmine:
 
 The Python tested is 3.8.10 but other Python3 versions should work. Python2 will not work.
 
-### .NET (5.0) Instructions
+### .NET (6.0) Instructions
 
-.NET (5.0) is required for MetaMorpheus (6.0 and higher will not work right now)
+.NET (6.0) is required for MetaMorpheus (5.0 for older versions of MetaProD)
+
+[Download Link](https://download.visualstudio.microsoft.com/download/pr/675f1077-ab10-40cf-ac18-d146a14ea18a/522055f875b0a2474dacfa25729d3231/dotnet-sdk-6.0.416-linux-x64.tar.gz)
+
+.NET was installed using the following commands as the user who will run MetaProD after downloading the file from the link above:
+
+`mkdir -p $HOME/dotnet && tar zxf dotnet-sdk-6.0.416-linux-x64.tar.gz -C $HOME/dotnet`
+
+For older versions of MetaProD (before October 2023), .NET (5.0) is required for MetaMorpheus
 
 [Download Link](https://download.visualstudio.microsoft.com/download/pr/904da7d0-ff02-49db-bd6b-5ea615cbdfc5/966690e36643662dcc65e3ca2423041e/dotnet-sdk-5.0.408-linux-x64.tar.gz)
 
 .NET was installed using the following commands as the user who will run MetaProD after downloading the file from the link above:
 
 `mkdir -p $HOME/dotnet && tar zxf dotnet-sdk-5.0.408-linux-x64.tar.gz -C $HOME/dotnet`
+
+For both versions: 
 
 Add the two lines to .bash_profile or the appropriate file:
 
